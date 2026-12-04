@@ -4,7 +4,7 @@
 
 </div>
 
-- Name: **restu aji** (kelala / `lucifersq`).
+- Name: **Restu Aji** (kelala / `lucifersq`).
 - From: **Yogyakarta, Indonesia**.
 - Currently: studying at **[Universitas Negeri Yogyakarta](https://www.uny.ac.id)**, into **Embedded Systems** & **FPGA**.
 - Also: building small games & web projects.
@@ -12,7 +12,9 @@
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lucifersq&layout=compact&hide_border=true&bg_color=2A2A2E&title_color=F2A7C0&text_color=ffffff)
+![JavaScript](https://img.shields.io/badge/JavaScript-2A2A2E?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Shell](https://img.shields.io/badge/Shell-2A2A2E?style=for-the-badge&logo=gnubash&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-2A2A2E?style=for-the-badge&logo=html5&logoColor=E34F26)
 
 </div>
 
