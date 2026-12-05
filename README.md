@@ -3,7 +3,7 @@
 <img src="img/banner.jpg" alt="banner" width="700">
 
 <a href="https://github.com/lucifersq">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E58AAE&center=true&vCenter=true&width=520&lines=Embedded+Systems+%26+FPGA+student;Building+small+games+%26+web+projects;Bocchi+the+Rock!+fan+%7C+audiophile" alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E58AAE&center=true&vCenter=true&width=520&lines=Electronics+Engineering+student;Embedded+Systems+%26+FPGA+enthusiast;Bocchi+the+Rock!+fan+%7C+audiophile" alt="typing animation" />
 </a>
 
 ![Followers](https://img.shields.io/github/followers/lucifersq?style=for-the-badge&color=E58AAE&labelColor=2A2A2E)
@@ -17,7 +17,7 @@
 
 - Name: **restu aji** (kelala / `lucifersq`).
 - From: **Yogyakarta, Indonesia**.
-- Currently: studying at **[Universitas Negeri Yogyakarta](https://www.uny.ac.id)**, into **Embedded Systems** & **FPGA**.
+- Currently: studying **Electronics Engineering** at **[Universitas Negeri Yogyakarta](https://www.uny.ac.id)**, into **Embedded Systems** & **FPGA**.
 - Also: building small games & web projects.
 - Off the clock: Bocchi the Rock! fan, audiophile 🎧.
 
@@ -33,10 +33,10 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| 🐍 [**sistem-tertanam-C1-kel3-snake**](https://github.com/lucifersq/sistem-tertanam-C1-kel3-snake) | Game snake, proyek kelompok Sistem Tertanam | ![](https://img.shields.io/badge/JavaScript-2A2A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-| 🔌 [**s01-embedded-fpga**](https://github.com/lucifersq/s01-embedded-fpga) | Praktikum embedded & FPGA | ![](https://img.shields.io/badge/JavaScript-2A2A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-| 🔔 [**besmart-notifier**](https://github.com/lucifersq/besmart-notifier) | Notifier berbasis JavaScript | ![](https://img.shields.io/badge/JavaScript-2A2A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-| 🌐 [**web**](https://github.com/lucifersq/web) | HTML web simple | ![](https://img.shields.io/badge/HTML-2A2A2E?style=flat-square&logo=html5&logoColor=E34F26) |
+| 🐍 [**sistem-tertanam-C1-kel3-snake**](https://github.com/lucifersq/sistem-tertanam-C1-kel3-snake) | Snake game, group project for the Embedded Systems course | ![](https://img.shields.io/badge/JavaScript-2A2A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) |
+| 🔌 [**s01-embedded-fpga**](https://github.com/lucifersq/s01-embedded-fpga) | Embedded systems & FPGA lab work | ![](https://img.shields.io/badge/JavaScript-2A2A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) |
+| 🔔 [**besmart-notifier**](https://github.com/lucifersq/besmart-notifier) | JavaScript-based notifier | ![](https://img.shields.io/badge/JavaScript-2A2A2E?style=flat-square&logo=javascript&logoColor=F7DF1E) |
+| 🌐 [**web**](https://github.com/lucifersq/web) | Simple HTML website | ![](https://img.shields.io/badge/HTML-2A2A2E?style=flat-square&logo=html5&logoColor=E34F26) |
 
 ### 🐍 Contribution Snake
 
