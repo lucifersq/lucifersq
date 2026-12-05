@@ -15,7 +15,7 @@
 
 ### 👤 About
 
-- Name: **restu aji** (kelala / `lucifersq`).
+- Name: **Restu Aji** (kelala / `lucifersq`).
 - From: **Yogyakarta, Indonesia**.
 - Currently: studying **Electronics Engineering** at **[Universitas Negeri Yogyakarta](https://www.uny.ac.id)**, into **Embedded Systems** & **FPGA**.
 - Also: building small games & web projects.
