@@ -7,7 +7,7 @@
 </a>
 
 ![Followers](https://img.shields.io/github/followers/lucifersq?style=for-the-badge&color=E58AAE&labelColor=2A2A2E)
-![Views](https://komarev.com/ghpvc/?username=lucifersq&style=for-the-badge&color=4FA3D1&labelColor=2A2A2E&label=PROFILE+VIEWS)
+![Views](https://komarev.com/ghpvc/?username=lucifersq&style=for-the-badge&color=B5654A&labelColor=2A2A2E&label=PROFILE+VIEWS)
 
 </div>
 
@@ -43,8 +43,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifersq/lucifersq/output/github-snake-dark.svg">
-  <img alt="snake animation" src="https://raw.githubusercontent.com/lucifersq/lucifersq/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucifersq/lucifersq/output/github-snake-dark.svg?v=2">
+  <img alt="snake animation" src="https://raw.githubusercontent.com/lucifersq/lucifersq/output/github-snake.svg?v=2">
 </picture>
 
 </div>
@@ -56,7 +56,7 @@
 📫 **restuajii.2026@gmail.com**
 
 [![](https://img.shields.io/badge/GITHUB-2A2A2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucifersq)
-[![](https://img.shields.io/badge/INSTAGRAM-4FA3D1?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPGNpcmNsZSBjeD0iMTcuMiIgY3k9IjYuOCIgcj0iMS4yIiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D)](https://www.instagram.com/rayrucc/)
+[![](https://img.shields.io/badge/INSTAGRAM-B5654A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPGNpcmNsZSBjeD0iMTcuMiIgY3k9IjYuOCIgcj0iMS4yIiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D)](https://www.instagram.com/rayrucc/)
 [![](https://img.shields.io/badge/LINKEDIN-E58AAE?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMuNSIgeT0iOS41IiB3aWR0aD0iMy41IiBoZWlnaHQ9IjExIi8%2BPGNpcmNsZSBjeD0iNS4yNSIgY3k9IjUuNSIgcj0iMiIvPjxwYXRoIGQ9Ik0xMCA5LjVoMy40djEuNmMuNi0xLjEgMS45LTEuOSAzLjYtMS45IDMgMCA0IDEuOCA0IDQuNnY2LjdoLTMuNXYtNmMwLTEuNC0uNC0yLjQtMS44LTIuNC0xLjUgMC0yLjIgMS0yLjIgMi41djUuOUgxMHoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/restu-aji-63940a362/)
 
 <img src="img/footer.png" alt="footer" width="700">
